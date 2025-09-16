@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tharun Naidu J G - Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Devicon CDN for skill logos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"> Tharun <span> Naidu J  G</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm <span>Tharun</span></h1>
+      <p>Software Developer | AI/ML Enthusiast | Cloud Engineer</p>
+      <a href="#projects" class="btn">Explore My Work</a>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I am an adaptable and results-driven software developer with strong expertise in AI/ML, 
+      cloud computing, and full-stack development. Passionate about building innovative solutions 
+      and continuously growing as a developer.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section bg-light">
+    <h2>Skills</h2>
+    <div id="skills-grid" class="skills-grid"></div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Healthcare Chatbot</h3>
+        <p>NLP-based chatbot providing medical consultation with a clean GUI.</p>
+      </div>
+      <div class="project-card">
+        <h3>Sentiment Analysis</h3>
+        <p>ML system classifying text emotions using scikit-learn & NLTK.</p>
+      </div>
+      <div class="project-card">
+        <h3>Task Management System</h3>
+        <p>AWS-powered task management with authentication & notifications.</p>
+      </div>
+      <div class="project-card">
+        <h3>Cloud Blogging Platform</h3>
+        <p>Firebase-based blogging platform with live sync & secure login.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section bg-light">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:tharunnaidu12y@gmail.com">tharunnaidu12y@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/tharun-naidu-444291274" target="_blank">Profile</a></p>
+    <p>GitHub: <a href="https://github.com/Tharungit169" target="_blank">Tharungit169</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Copyright 2025 Tharun Naidu J G </p>
+  </footer>
+
+  <script>
+    // Smooth scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+
+    
+    const skills = [
+      { icon: "devicon-c-plain", text: "C" },
+      { icon: "devicon-java-plain", text: "Java" },
+      { icon: "devicon-python-plain", text: "Python" },
+      { icon: "devicon-javascript-plain", text: "JavaScript" },
+      { icon: "devicon-amazonwebservices-original", text: "AWS" },
+      { icon: "devicon-firebase-plain", text: "Firebase" },
+      { icon: "devicon-html5-plain", text: "HTML" },
+      { icon: "devicon-css3-plain", text: "CSS" },
+      { icon: "devicon-php-plain", text: "PHP" },
+      { icon: "devicon-mysql-plain", text: "MySQL" },
+      { icon: "devicon-docker-plain", text: "Docker" },
+      { icon: "devicon-jenkins-plain", text: "Jenkins" },
+      { icon: "devicon-tensorflow-original", text: "TensorFlow" },
+      { icon: "devicon-pytorch-original", text: "PyTorch" },
+    ];
+
+    const skillsGrid = document.getElementById("skills-grid");
+
+    skills.forEach(skill => {
+      const div = document.createElement("div");
+      div.className = "skill-card";
+      div.innerHTML = `<i class="${skill.icon}"></i> ${skill.text}`;
+      skillsGrid.appendChild(div);
+    });
+  </script>
+</body>
+</html>

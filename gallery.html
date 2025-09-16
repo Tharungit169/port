@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery - Tharun Naidu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Tharun<span> Naidu J G</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- Gallery -->
+  <section class="section">
+    <div class="gallery-grid">
+      <img src="C:\Users\Tarun Naidu\Desktop\Softtek_MR001.webp" alt="Image 1">
+      <img src="C:\Users\Tarun Naidu\Desktop\download.jpg" alt="Image 2">
+      <img src="C:\Users\Tarun Naidu\Desktop\download2.png" alt="Image 3">
+    </div>
+  </section>
+
+  <footer>
+    <p>Copyright 2025 Tharun Naidu J G </p>
+  </footer>
+
+  <script>
+    // Lightbox effect
+    const images = document.querySelectorAll(".gallery-grid img");
+    images.forEach(img => {
+      img.addEventListener("click", () => {
+        const overlay = document.createElement("div");
+        overlay.classList.add("lightbox");
+        overlay.innerHTML = `<img src="${img.src}" alt=""><span>&times;</span>`;
+        document.body.appendChild(overlay);
+
+        overlay.querySelector("span").addEventListener("click", () => overlay.remove());
+      });
+    });
+  </script>
+</body>
+</html>
